@@ -1,0 +1,22 @@
+# Variables de entorno (¡MUY IMPORTANTE!)
+.env
+
+# Archivos de caché y configuración de Python
+__pycache__/
+*.pyc
+
+# Archivos de Streamlit y bases de datos locales
+.streamlit/
+memory.json
+
+# Carpetas de entorno virtual (si llegas a crear una)
+venv/
+env/
+
+# Archivos de audio temporales
+voice_temp.mp3
+final_news_report.mp3
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

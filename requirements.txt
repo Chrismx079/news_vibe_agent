@@ -1,0 +1,6 @@
+tavily-python
+google-generativeai
+python-dotenv
+edge-tts
+pydub
+streamlit
